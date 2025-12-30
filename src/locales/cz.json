@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "AutoStyle Covers | Prémiové autopotahy a čalounění",
+    "description": "Proměňte interiér svého vozu prémiovými autopotahy a profesionálním čalouněním. Kvalitní materiály, dokonalé padnutí a výjimečné řemeslné zpracování.",
+    "keywords": "autopotahy, čalounění aut, interiér auta, kožené sedačky, potahy na sedadla"
+  },
+  "nav": {
+    "home": "Domů",
+    "catalogue": "Katalog",
+    "contact": "Kontakt",
+    "cart": "Košík"
+  },
+  "hero": {
+    "title": "PROMĚŇTE SVŮJ VŮZ",
+    "subtitle": "Prémiové autopotahy a čalounění",
+    "description": "Povyšte interiér svého vozu našimi ručně vyráběnými autopotahy a profesionálními čalounickými službami. Navrženo pro styl, pohodlí a odolnost.",
+    "cta": "Nakupovat",
+    "secondary_cta": "Zobrazit služby"
+  },
+  "newArrivals": {
+    "title": "NOVINKY",
+    "subtitle": "Čerstvé styly právě dorazily",
+    "viewAll": "Zobrazit všechny produkty"
+  },
+  "deals": {
+    "title": "HORKÉ NABÍDKY",
+    "subtitle": "Časově omezené akce",
+    "badge": "AKCE",
+    "originalPrice": "Původní cena",
+    "discount": "SLEVA"
+  },
+  "about": {
+    "title": "O NÁS",
+    "subtitle": "Vytváříme dokonalost od roku 2010",
+    "description": "AutoStyle Covers je předním dodavatelem prémiových autopotahů a čalounických služeb. S více než desetiletou zkušeností jsme proměnili tisíce interiérů vozidel po celé Evropě.",
+    "feature1": {
+      "title": "Prémiové materiály",
+      "description": "Používáme pouze nejkvalitnější kůži, látky a syntetické materiály od důvěryhodných evropských dodavatelů."
+    },
+    "feature2": {
+      "title": "Dokonalé padnutí",
+      "description": "Každý potah je přesně střižen pomocí pokročilých technologií pro bezchybné padnutí na váš konkrétní model vozidla."
+    },
+    "feature3": {
+      "title": "Mistrovské řemeslo",
+      "description": "Naši zkušení řemeslníci kombinují tradiční techniky s moderními inovacemi pro nepřekonatelnou kvalitu."
+    },
+    "stat1": {
+      "value": "250+",
+      "label": "Spokojených zákazníků"
+    },
+    "stat2": {
+      "value": "50+",
+      "label": "Modelů vozidel"
+    },
+    "stat3": {
+      "value": "4+",
+      "label": "Let zkušeností"
+    }
+  },
+  "reviews": {
+    "title": "RECENZE ZÁKAZNÍKŮ",
+    "subtitle": "Co říkají naši klienti",
+    "review1": {
+      "name": "Martin K.",
+      "car": "BMW 3 Series",
+      "text": "Naprosto ohromující kvalita! Kožené potahy sedadel kompletně proměnily mé auto. Perfektní padnutí a řemeslné zpracování je vynikající."
+    },
+    "review2": {
+      "name": "Jana P.",
+      "car": "Škoda Octavia",
+      "text": "Profesionální servis od začátku do konce. Tým mi pomohl vybrat dokonalý materiál a barvu. Mé auto vypadá jako nové!"
+    },
+    "review3": {
+      "name": "Petr H.",
+      "car": "Volkswagen Golf",
+      "text": "Nejlepší investice do mého auta. Potahy jsou odolné, snadno se čistí a vypadají prémiově. Vřele doporučuji AutoStyle!"
+    },
+    "review4": {
+      "name": "Elena S.",
+      "car": "Mercedes C-Class",
+      "text": "Výjimečná pozornost k detailům. Šití a povrchová úprava jsou bezchybné. Stojí za každou korunu!"
+    }
+  },
+  "categories": {
+    "all": "Všechny produkty",
+    "floorMats": "EVA koberce",
+    "upholstery": "Čalounění"
+  },
+  "products": {
+    "addToCart": "Přidat do košíku",
+    "viewDetails": "Zobrazit detaily",
+    "inStock": "K dispozici",
+    "outOfStock": "Nedostupné",
+    "priceOnRequest": "Cena na dotaz",
+    "contactUs": "Kontaktujte nás",
+    "colors": "Dostupné barvy",
+    "materials": "Materiál",
+    "compatibility": "Pro vozidla"
+  },
+  "contact": {
+    "title": "KONTAKTUJTE NÁS",
+    "subtitle": "Jsme tu pro vás",
+    "description": "Máte dotazy ohledně našich produktů nebo služeb? Potřebujete pomoc s výběrem správných potahů pro vaše vozidlo? Náš tým je připraven vám pomoci.",
+    "form": {
+      "name": "Vaše jméno",
+      "email": "E-mailová adresa",
+      "phone": "Telefonní číslo",
+      "subject": "Předmět",
+      "message": "Vaše zpráva",
+      "submit": "Odeslat zprávu",
+      "success": "Děkujeme! Vaše zpráva byla úspěšně odeslána.",
+      "error": "Něco se pokazilo. Zkuste to prosím znovu."
+    },
+    "info": {
+      "phone": "Telefon",
+      "email": "E-mail",
+      "hours": "Pracovní doba",
+      "hoursValue": "Po-Pá: 9:00-18:00",
+      "address": "Adresa"
+    },
+    "whatsapp": "Chatovat na WhatsApp",
+    "messenger": "Napsat na Facebook"
+  },
+  "footer": {
+    "description": "Prémiové autopotahy a čalounické služby. Proměňte interiér svého vozidla kvalitou a stylem.",
+    "quickLinks": "Rychlé odkazy",
+    "legal": "Právní informace",
+    "followUs": "Sledujte nás",
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Přihlaste se k exkluzivním nabídkám a novinkám",
+      "placeholder": "Zadejte svůj e-mail",
+      "button": "Přihlásit"
+    },
+    "copyright": "© 2024 AutoStyle Covers. Všechna práva vyhrazena.",
+    "terms": "Obchodní podmínky",
+    "privacy": "Ochrana osobních údajů",
+    "cookies": "Zásady cookies"
+  },
+  "cookies": {
+    "title": "🏎️ Cookie Pit Stop",
+    "description": "Používáme cookies ke zlepšení vašeho prohlížení a analýze návštěvnosti webu. Kliknutím na 'Přijmout vše' souhlasíte s používáním cookies.",
+    "accept": "Přijmout vše",
+    "reject": "Odmítnout vše",
+    "customize": "Přizpůsobit",
+    "necessary": "Nezbytné",
+    "analytics": "Analytické",
+    "marketing": "Marketingové",
+    "save": "Uložit předvolby"
+  },
+  "legal": {
+    "termsTitle": "Obchodní podmínky",
+    "privacyTitle": "Ochrana osobních údajů (GDPR)",
+    "cookiesTitle": "Zásady cookies",
+    "lastUpdated": "Poslední aktualizace"
+  },
+  "cart": {
+    "title": "Nákupní košík",
+    "empty": "Váš košík je prázdný",
+    "total": "Celkem",
+    "checkout": "Pokračovat k pokladně",
+    "continueShopping": "Pokračovat v nákupu",
+    "remove": "Odstranit"
+  }
+}

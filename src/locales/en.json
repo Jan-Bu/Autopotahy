@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "AutoStyle Covers | Premium Car Seat Covers & Upholstery",
+    "description": "Transform your car interior with premium custom seat covers and professional upholstery services. High-quality materials, perfect fit, and exceptional craftsmanship.",
+    "keywords": "car seat covers, auto upholstery, custom car interior, leather seats, vehicle covers"
+  },
+  "nav": {
+    "home": "Home",
+    "catalogue": "Catalogue",
+    "contact": "Contact",
+    "cart": "Cart"
+  },
+  "hero": {
+    "title": "TRANSFORM YOUR RIDE",
+    "subtitle": "Premium Seat Covers & Upholstery",
+    "description": "Elevate your car interior with our handcrafted seat covers and professional upholstery services. Built for style, comfort, and durability.",
+    "cta": "Shop Now",
+    "secondary_cta": "View Services"
+  },
+  "newArrivals": {
+    "title": "NEW ARRIVALS",
+    "subtitle": "Fresh Styles Just Dropped",
+    "viewAll": "View All Products"
+  },
+  "deals": {
+    "title": "HOT DEALS",
+    "subtitle": "Limited Time Offers",
+    "badge": "SALE",
+    "originalPrice": "Original Price",
+    "discount": "OFF"
+  },
+  "about": {
+    "title": "ABOUT US",
+    "subtitle": "Crafting Excellence Since 2010",
+    "description": "AutoStyle Covers is a leading provider of premium car seat covers and upholstery services. With over a decade of experience, we've transformed thousands of vehicle interiors across Europe.",
+    "feature1": {
+      "title": "Premium Materials",
+      "description": "We use only the finest leather, fabric, and synthetic materials sourced from trusted European suppliers."
+    },
+    "feature2": {
+      "title": "Perfect Fit",
+      "description": "Every cover is precision-cut using advanced technology to ensure a flawless fit for your specific vehicle model."
+    },
+    "feature3": {
+      "title": "Expert Craftsmanship",
+      "description": "Our skilled artisans combine traditional techniques with modern innovation for unmatched quality."
+    },
+    "stat1": {
+      "value": "250+",
+      "label": "Happy Customers"
+    },
+    "stat2": {
+      "value": "50+",
+      "label": "Vehicle Models"
+    },
+    "stat3": {
+      "value": "4+",
+      "label": "Years Experience"
+    }
+  },
+  "reviews": {
+    "title": "CUSTOMER REVIEWS",
+    "subtitle": "What Our Clients Say",
+    "review1": {
+      "name": "Martin K.",
+      "car": "BMW 3 Series",
+      "text": "Absolutely stunning quality! The leather seat covers transformed my car completely. Perfect fit and the craftsmanship is outstanding."
+    },
+    "review2": {
+      "name": "Jana P.",
+      "car": "Škoda Octavia",
+      "text": "Professional service from start to finish. The team helped me choose the perfect material and color. My car looks brand new!"
+    },
+    "review3": {
+      "name": "Petr H.",
+      "car": "Volkswagen Golf",
+      "text": "Best investment for my car. The covers are durable, easy to clean, and look premium. Highly recommend AutoStyle!"
+    },
+    "review4": {
+      "name": "Elena S.",
+      "car": "Mercedes C-Class",
+      "text": "Exceptional attention to detail. The stitching and finish are impeccable. Worth every penny!"
+    }
+  },
+  "categories": {
+    "all": "All Products",
+    "floorMats": "EVA Floor Mats",
+    "upholstery": "Upholstery"
+  },
+  "products": {
+    "addToCart": "Add to Cart",
+    "viewDetails": "View Details",
+    "inStock": "Available",
+    "outOfStock": "Not Available",
+    "priceOnRequest": "Price on Request",
+    "contactUs": "Contact Us",
+    "colors": "Available Colors",
+    "materials": "Material",
+    "compatibility": "For Vehicles"
+  },
+  "contact": {
+    "title": "GET IN TOUCH",
+    "subtitle": "We're Here to Help",
+    "description": "Have questions about our products or services? Need help choosing the right covers for your vehicle? Our team is ready to assist you.",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "success": "Thank you! Your message has been sent successfully.",
+      "error": "Something went wrong. Please try again."
+    },
+    "info": {
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Business Hours",
+      "hoursValue": "Mon-Fri: 9:00-18:00",
+      "address": "Address"
+    },
+    "whatsapp": "Chat on WhatsApp",
+    "messenger": "Message on Facebook"
+  },
+  "footer": {
+    "description": "Premium car seat covers and upholstery services. Transform your vehicle interior with quality and style.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "followUs": "Follow Us",
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Subscribe for exclusive deals and updates",
+      "placeholder": "Enter your email",
+      "button": "Subscribe"
+    },
+    "copyright": "© 2024 AutoStyle Covers. All rights reserved.",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "cookies": "Cookie Policy"
+  },
+  "cookies": {
+    "title": "🏎️ Cookie Pit Stop",
+    "description": "We use cookies to enhance your browsing experience and analyze site traffic. By clicking 'Accept All', you consent to our use of cookies.",
+    "accept": "Accept All",
+    "reject": "Reject All",
+    "customize": "Customize",
+    "necessary": "Necessary",
+    "analytics": "Analytics",
+    "marketing": "Marketing",
+    "save": "Save Preferences"
+  },
+  "legal": {
+    "termsTitle": "Terms & Conditions",
+    "privacyTitle": "Privacy Policy (GDPR)",
+    "cookiesTitle": "Cookie Policy",
+    "lastUpdated": "Last Updated"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Proceed to Checkout",
+    "continueShopping": "Continue Shopping",
+    "remove": "Remove"
+  }
+}
