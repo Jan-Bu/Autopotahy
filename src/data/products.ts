@@ -45,7 +45,28 @@ export const products: Product[] = [
     images: [
       'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80'
     ],
-    colors: ['#1a1a1a', '#333333', '#8B4513', '#C0C0C0', '#1E3A5F', '#8B0000'],
+    colors: [
+      '#1a1a1a', // 01 Black
+      '#3d3d3d', // 02 Dark Grey
+      '#4a4a4a', // 03 Dark Grey
+      '#6b6b6b', // 04 Grey
+      '#4a3728', // 05 Dark Brown
+      '#8b7355', // 06 Light Brown
+      '#c4b39a', // 07 Beige
+      '#d4c4a8', // 08 Beige
+      '#1e3a5f', // 09 Dark Blue
+      '#4a7c9b', // 10 Light Blue
+      '#2d5a4a', // 11 Emerald
+      '#5c5c4a', // 12 Dark Khaki
+      '#8b8b6b', // 13 Khaki
+      '#4a7a4a', // 14 Green
+      '#7ab87a', // 15 Light Green
+      '#ff8c00', // 16 Orange
+      '#cc0000', // 17 Red
+      '#6b3fa0', // 18 Purple
+      '#ff69b4', // 19 Pink
+      '#722f37', // 20 Burgundy
+    ],
     material: 'EVA',
     compatibility: ['Všechna vozidla'],
     inStock: true,
@@ -71,7 +92,28 @@ export const products: Product[] = [
     images: [
       'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80'
     ],
-    colors: ['#1a1a1a', '#333333', '#8B4513', '#C0C0C0', '#1E3A5F', '#8B0000'],
+    colors: [
+      '#1a1a1a', // 01 Black
+      '#3d3d3d', // 02 Dark Grey
+      '#4a4a4a', // 03 Dark Grey
+      '#6b6b6b', // 04 Grey
+      '#4a3728', // 05 Dark Brown
+      '#8b7355', // 06 Light Brown
+      '#c4b39a', // 07 Beige
+      '#d4c4a8', // 08 Beige
+      '#1e3a5f', // 09 Dark Blue
+      '#4a7c9b', // 10 Light Blue
+      '#2d5a4a', // 11 Emerald
+      '#5c5c4a', // 12 Dark Khaki
+      '#8b8b6b', // 13 Khaki
+      '#4a7a4a', // 14 Green
+      '#7ab87a', // 15 Light Green
+      '#ff8c00', // 16 Orange
+      '#cc0000', // 17 Red
+      '#6b3fa0', // 18 Purple
+      '#ff69b4', // 19 Pink
+      '#722f37', // 20 Burgundy
+    ],
     material: 'EVA',
     compatibility: ['Všechna vozidla'],
     inStock: true
@@ -96,11 +138,58 @@ export const products: Product[] = [
     images: [
       'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80'
     ],
-    colors: ['#1a1a1a', '#333333', '#8B4513', '#C0C0C0', '#1E3A5F', '#8B0000'],
+    colors: [
+      '#1a1a1a', // 01 Black
+      '#3d3d3d', // 02 Dark Grey
+      '#4a4a4a', // 03 Dark Grey
+      '#6b6b6b', // 04 Grey
+      '#4a3728', // 05 Dark Brown
+      '#8b7355', // 06 Light Brown
+      '#c4b39a', // 07 Beige
+      '#d4c4a8', // 08 Beige
+      '#1e3a5f', // 09 Dark Blue
+      '#4a7c9b', // 10 Light Blue
+      '#2d5a4a', // 11 Emerald
+      '#5c5c4a', // 12 Dark Khaki
+      '#8b8b6b', // 13 Khaki
+      '#4a7a4a', // 14 Green
+      '#7ab87a', // 15 Light Green
+      '#ff8c00', // 16 Orange
+      '#cc0000', // 17 Red
+      '#6b3fa0', // 18 Purple
+      '#ff69b4', // 19 Pink
+      '#722f37', // 20 Burgundy
+    ],
     material: 'EVA',
     compatibility: ['Všechna vozidla'],
     inStock: true,
     isNew: true
+  },
+  // CLASSIC FLOOR MATS (non-EVA)
+  {
+    id: 'floor-001',
+    category: 'floorMats',
+    name: {
+      en: 'Classic Floor Mats',
+      cz: 'Klasické koberce',
+      ua: 'Класичні килимки',
+      ru: 'Классические коврики'
+    },
+    description: {
+      en: 'Classic floor mats made from premium materials. Choose from velour, textile, rubber, TPE, leather, eco-leather, or Alcantara. Custom fit for your vehicle.',
+      cz: 'Klasické koberce z prémiových materiálů. Na výběr: velur, textil, guma, TPE, kůže, eko-kůže nebo Alcantara. Přesné padnutí pro vaše vozidlo.',
+      ua: 'Класичні килимки з преміальних матеріалів. На вибір: велюр, текстиль, гума, TPE, шкіра, еко-шкіра або Алькантара. Ідеальна посадка для вашого автомобіля.',
+      ru: 'Классические коврики из премиальных материалов. На выбор: велюр, текстиль, резина, TPE, кожа, эко-кожа или Алькантара. Идеальная посадка для вашего автомобиля.'
+    },
+    priceOnRequest: true,
+    image: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80',
+    images: [
+      'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80'
+    ],
+    colors: [],
+    material: 'Velur / Textil / Guma / TPE / Kůže / Eko-kůže / Alcantara',
+    compatibility: ['Všechna vozidla'],
+    inStock: true
   },
   // UPHOLSTERY SERVICES
   {
@@ -133,16 +222,16 @@ export const products: Product[] = [
     id: 'up-002',
     category: 'upholstery',
     name: {
-      en: 'Seat Upholstery',
-      cz: 'Čalounění sedadel',
-      ua: 'Перетягування сидінь',
-      ru: 'Перетяжка сидений'
+      en: 'Partial Upholstery',
+      cz: 'Částečné čalounění',
+      ua: 'Часткове перетягування',
+      ru: 'Частичная перетяжка'
     },
     description: {
-      en: 'Professional seat upholstery service. Choice of materials: Alcantara, Antara, leather, eco-leather, and textile. Customized according to your preferences.',
-      cz: 'Profesionální čalounění sedadel. Výběr materiálů: Alcantara, Antara, kůže, eko-kůže a textil. Upraveno podle vašich přání.',
-      ua: 'Професійне перетягування сидінь. Вибір матеріалів: Алькантара, Антара, шкіра, еко-шкіра та текстиль. Налаштовано за вашими побажаннями.',
-      ru: 'Профессиональная перетяжка сидений. Выбор материалов: Алькантара, Антара, кожа, эко-кожа и текстиль. Настроено по вашим пожеланиям.'
+      en: 'Partial upholstery service for selected car parts. Choose the part you want to upholster: seats, ceiling, door panels, armrests, or steering wheel. Premium materials available.',
+      cz: 'Částečné čalounění vybraných částí vozu. Vyberte si část, kterou chcete přečalounit: sedadla, strop, výplně dveří, loketní opěrky nebo volant. Prémiové materiály k dispozici.',
+      ua: 'Часткове перетягування вибраних частин авто. Оберіть частину для перетягування: сидіння, стеля, обшивка дверей, підлокітники або кермо. Преміальні матеріали.',
+      ru: 'Частичная перетяжка выбранных частей авто. Выберите часть для перетяжки: сиденья, потолок, обшивка дверей, подлокотники или руль. Премиальные материалы.'
     },
     priceOnRequest: true,
     image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80',
@@ -153,106 +242,5 @@ export const products: Product[] = [
     material: 'Alcantara / Antara / Kůže / Eko-kůže / Textil',
     compatibility: ['Všechna vozidla'],
     inStock: true
-  },
-  {
-    id: 'up-003',
-    category: 'upholstery',
-    name: {
-      en: 'Ceiling Upholstery',
-      cz: 'Čalounění stropu',
-      ua: 'Перетягування стелі',
-      ru: 'Перетяжка потолка'
-    },
-    description: {
-      en: 'Headliner upholstery service. Restore or customize your vehicle ceiling with premium materials: Alcantara, Antara, or textile.',
-      cz: 'Čalounění stropu vozidla. Obnovte nebo upravte strop vašeho vozu prémiovými materiály: Alcantara, Antara nebo textil.',
-      ua: 'Перетягування стелі автомобіля. Відновіть або налаштуйте стелю вашого авто преміальними матеріалами: Алькантара, Антара або текстиль.',
-      ru: 'Перетяжка потолка автомобиля. Восстановите или настройте потолок вашего авто премиальными материалами: Алькантара, Антара или текстиль.'
-    },
-    priceOnRequest: true,
-    image: 'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80',
-    images: [
-      'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80'
-    ],
-    colors: [],
-    material: 'Alcantara / Antara / Textil',
-    compatibility: ['Všechna vozidla'],
-    inStock: true
-  },
-  {
-    id: 'up-004',
-    category: 'upholstery',
-    name: {
-      en: 'Door Panel Upholstery',
-      cz: 'Výplně dveří',
-      ua: 'Обшивка дверей',
-      ru: 'Обшивка дверей'
-    },
-    description: {
-      en: 'Door panel upholstery and restoration. Premium materials and expert craftsmanship for a complete interior transformation.',
-      cz: 'Čalounění a renovace výplní dveří. Prémiové materiály a odborné řemeslné zpracování pro kompletní proměnu interiéru.',
-      ua: 'Обшивка та реставрація дверних панелей. Преміальні матеріали та експертна майстерність для повної трансформації салону.',
-      ru: 'Обшивка и реставрация дверных панелей. Премиальные материалы и экспертное мастерство для полной трансформации салона.'
-    },
-    priceOnRequest: true,
-    image: 'https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=800&q=80',
-    images: [
-      'https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=800&q=80'
-    ],
-    colors: [],
-    material: 'Alcantara / Antara / Kůže / Eko-kůže / Textil',
-    compatibility: ['Všechna vozidla'],
-    inStock: true
-  },
-  {
-    id: 'up-005',
-    category: 'upholstery',
-    name: {
-      en: 'Armrest Upholstery',
-      cz: 'Loketní opěrky',
-      ua: 'Підлокітники',
-      ru: 'Подлокотники'
-    },
-    description: {
-      en: 'Armrest upholstery and restoration. Renew worn armrests with premium materials matching your interior.',
-      cz: 'Čalounění a renovace loketních opěrek. Obnovte opotřebené opěrky prémiovými materiály laděnými s vaším interiérem.',
-      ua: 'Обшивка та реставрація підлокітників. Оновіть зношені підлокітники преміальними матеріалами, що відповідають вашому салону.',
-      ru: 'Обшивка и реставрация подлокотников. Обновите изношенные подлокотники премиальными материалами, подходящими к вашему салону.'
-    },
-    priceOnRequest: true,
-    image: 'https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=800&q=80',
-    images: [
-      'https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?w=800&q=80'
-    ],
-    colors: [],
-    material: 'Alcantara / Antara / Kůže / Eko-kůže',
-    compatibility: ['Všechna vozidla'],
-    inStock: true
-  },
-  {
-    id: 'up-006',
-    category: 'upholstery',
-    name: {
-      en: 'Steering Wheel Upholstery',
-      cz: 'Přečalounění volantu',
-      ua: 'Перетягування керма',
-      ru: 'Перетяжка руля'
-    },
-    description: {
-      en: 'Custom steering wheel upholstery. Improve grip and aesthetics with Alcantara, Antara, or leather wrap.',
-      cz: 'Přečalounění volantu na míru. Zlepšete úchop a estetiku s Alcantarou, Antarou nebo kůží.',
-      ua: 'Індивідуальне перетягування керма. Покращте хват та естетику з Алькантарою, Антарою або шкірою.',
-      ru: 'Индивидуальная перетяжка руля. Улучшите хват и эстетику с Алькантарой, Антарой или кожей.'
-    },
-    priceOnRequest: true,
-    image: 'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800&q=80',
-    images: [
-      'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800&q=80'
-    ],
-    colors: ['#1a1a1a', '#8B4513', '#8B0000'],
-    material: 'Alcantara / Antara / Kůže',
-    compatibility: ['Všechna vozidla'],
-    inStock: true,
-    isNew: true
   }
 ];

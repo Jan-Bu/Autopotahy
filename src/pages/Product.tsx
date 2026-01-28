@@ -9,6 +9,8 @@ import { useLanguage } from '@/contexts/LanguageContext';
 import { useShopifyProduct } from '@/hooks/useShopifyProducts';
 import { cn } from '@/lib/utils';
 import { EVAVehicleSelector } from '@/components/products/EVAVehicleSelector';
+import { MaterialSelector } from '@/components/products/MaterialSelector';
+import { UpholsteryPartSelector } from '@/components/products/UpholsteryPartSelector';
 
 const Product = () => {
   const { id } = useParams<{ id: string }>();
@@ -106,10 +108,18 @@ const Product = () => {
                   <h1 className="font-display text-3xl md:text-4xl font-black text-foreground mb-2">
                     {name}
                   </h1>
-                  {/* Show price selector for EVA mats, otherwise show price on request */}
-                  {(product.id === 'eva-002' || product.id === 'eva-003') ? (
+                  {/* Show appropriate selector based on product type */}
+                  {product.id === 'eva-002' || product.id === 'eva-003' ? (
+                    // 2D and 3D EVA mats with vehicle price selector
                     <EVAVehicleSelector matType={product.id === 'eva-002' ? '2D' : '3D'} />
+                  ) : product.id === 'floor-001' ? (
+                    // Classic floor mats with material selector
+                    <MaterialSelector />
+                  ) : product.id === 'up-002' ? (
+                    // Partial upholstery with part selector
+                    <UpholsteryPartSelector />
                   ) : (
+                    // Everything else (classic EVA, complete upholstery) - price on request
                     <div className="flex items-baseline gap-3">
                       <span className="font-display text-3xl font-black text-primary">
                         {t.products.priceOnRequest}
