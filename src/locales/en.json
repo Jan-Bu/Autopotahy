@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "AutoStyle Covers | Premium Car Seat Covers & Upholstery",
+    "title": "Autotex | Premium Car Seat Covers & Upholstery",
     "description": "Transform your car interior with premium custom seat covers and professional upholstery services. High-quality materials, perfect fit, and exceptional craftsmanship.",
     "keywords": "car seat covers, auto upholstery, custom car interior, leather seats, vehicle covers"
   },
@@ -11,7 +11,7 @@
     "cart": "Cart"
   },
   "hero": {
-    "title": "TRANSFORM YOUR RIDE",
+    "title": "MAKE YOUR CAR EXCEPTIONAL",
     "subtitle": "Premium Seat Covers & Upholstery",
     "description": "Elevate your car interior with our handcrafted seat covers and professional upholstery services. Built for style, comfort, and durability.",
     "cta": "Shop Now",
@@ -32,7 +32,7 @@
   "about": {
     "title": "ABOUT US",
     "subtitle": "Crafting Excellence Since 2010",
-    "description": "AutoStyle Covers is a leading provider of premium car seat covers and upholstery services. With over a decade of experience, we've transformed thousands of vehicle interiors across Europe.",
+    "description": "Autotex is a leading provider of premium car seat covers and upholstery services. With over a decade of experience, we've transformed thousands of vehicle interiors across Europe.",
     "feature1": {
       "title": "Premium Materials",
       "description": "We use only the finest leather, fabric, and synthetic materials sourced from trusted European suppliers."
@@ -74,7 +74,7 @@
     "review3": {
       "name": "Petr H.",
       "car": "Volkswagen Golf",
-      "text": "Best investment for my car. The covers are durable, easy to clean, and look premium. Highly recommend AutoStyle!"
+      "text": "Best investment for my car. The covers are durable, easy to clean, and look premium. Highly recommend Autotex!"
     },
     "review4": {
       "name": "Elena S.",
@@ -133,7 +133,7 @@
       "placeholder": "Enter your email",
       "button": "Subscribe"
     },
-    "copyright": "© 2024 AutoStyle Covers. All rights reserved.",
+    "copyright": "© 2024 Autotex. All rights reserved.",
     "terms": "Terms & Conditions",
     "privacy": "Privacy Policy",
     "cookies": "Cookie Policy"

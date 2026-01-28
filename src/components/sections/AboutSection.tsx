@@ -32,7 +32,31 @@ const StatCounter = ({ value, label, shouldAnimate }: { value: string; label: st
 export const AboutSection = () => {
   const { t } = useLanguage();
   const [hasAnimated, setHasAnimated] = useState(false);
+  const [activeVideo, setActiveVideo] = useState<1 | 2>(1);
   const statsRef = useRef<HTMLDivElement>(null);
+  const video1Ref = useRef<HTMLVideoElement>(null);
+  const video2Ref = useRef<HTMLVideoElement>(null);
+
+  // Set playback speed and handle video switching
+  useEffect(() => {
+    const video1 = video1Ref.current;
+    const video2 = video2Ref.current;
+
+    if (video1) {
+      video1.playbackRate = 0.5;
+      video1.onended = () => {
+        setActiveVideo(2);
+        video2?.play();
+      };
+    }
+    if (video2) {
+      video2.playbackRate = 0.8;
+      video2.onended = () => {
+        setActiveVideo(1);
+        video1?.play();
+      };
+    }
+  }, []);
 
   const features = [
     { icon: Shield, title: t.about.feature1.title, description: t.about.feature1.description },
@@ -72,13 +96,25 @@ export const AboutSection = () => {
 
       <div className="container mx-auto px-4 relative">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Left - Image */}
+          {/* Left - Video */}
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden">
-              <img
-                src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80"
-                alt="Car interior"
-                className="w-full aspect-[4/3] object-cover"
+              <video
+                ref={video1Ref}
+                src="/videos/montage.webm"
+                autoPlay
+                muted
+                playsInline
+                className="w-full aspect-[4/4.5] object-cover"
+                style={{ opacity: activeVideo === 1 ? 1 : 0, transition: 'opacity 0.3s' }}
+              />
+              <video
+                ref={video2Ref}
+                src="/videos/ukazka_prace.webm"
+                muted
+                playsInline
+                className="absolute inset-0 w-full h-full object-cover"
+                style={{ opacity: activeVideo === 2 ? 1 : 0, transition: 'opacity 0.3s' }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
             </div>

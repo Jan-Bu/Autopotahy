@@ -9,7 +9,7 @@ const termsContent = {
     sections: [
       {
         title: '1. General Provisions',
-        content: `These Terms and Conditions (hereinafter referred to as "Terms") govern the rights and obligations of the seller, AutoStyle Covers s.r.o., with registered office at Pražská 123, 110 00 Prague 1, Czech Republic, Company ID: 12345678 (hereinafter referred to as "Seller"), and the buyer (hereinafter referred to as "Buyer") in the sale of goods through the online store at www.autostyle-covers.cz (hereinafter referred to as "E-shop").
+        content: `These Terms and Conditions (hereinafter referred to as "Terms") govern the rights and obligations of the seller, Autotex s.r.o., with registered office at Pražská 123, 110 00 Prague 1, Czech Republic, Company ID: 12345678 (hereinafter referred to as "Seller"), and the buyer (hereinafter referred to as "Buyer") in the sale of goods through the online store at www.autotex.cz (hereinafter referred to as "E-shop").
 
 By placing an order in the E-shop, the Buyer confirms that they have read these Terms and agree to them.`
       },
@@ -64,7 +64,7 @@ By placing an order in the E-shop, the Buyer confirms that they have read these 
 
 6.2 The warranty period begins on the date of receipt of the goods by the Buyer.
 
-6.3 The claim can be made by email at reklamace@autostyle-covers.cz or by post to the Seller's address.
+6.3 The claim can be made by email at reklamace@autotex.cz or by post to the Seller's address.
 
 6.4 The Seller shall handle the claim within 30 days of its receipt, unless a longer period is agreed with the Buyer.`
       },
@@ -92,7 +92,7 @@ By placing an order in the E-shop, the Buyer confirms that they have read these 
     sections: [
       {
         title: '1. Úvodní ustanovení',
-        content: `Tyto obchodní podmínky (dále jen „Podmínky") upravují práva a povinnosti prodávajícího, společnosti AutoStyle Covers s.r.o., se sídlem Pražská 123, 110 00 Praha 1, IČO: 12345678 (dále jen „Prodávající"), a kupujícího (dále jen „Kupující") při prodeji zboží prostřednictvím internetového obchodu na adrese www.autostyle-covers.cz (dále jen „E-shop").
+        content: `Tyto obchodní podmínky (dále jen „Podmínky") upravují práva a povinnosti prodávajícího, společnosti Autotex s.r.o., se sídlem Pražská 123, 110 00 Praha 1, IČO: 12345678 (dále jen „Prodávající"), a kupujícího (dále jen „Kupující") při prodeji zboží prostřednictvím internetového obchodu na adrese www.autotex.cz (dále jen „E-shop").
 
 Odesláním objednávky v E-shopu Kupující potvrzuje, že se s těmito Podmínkami seznámil a souhlasí s nimi.`
       },
@@ -147,7 +147,7 @@ Odesláním objednávky v E-shopu Kupující potvrzuje, že se s těmito Podmín
 
 6.2 Záruční doba počíná běžet dnem převzetí zboží Kupujícím.
 
-6.3 Reklamaci lze uplatnit e-mailem na adrese reklamace@autostyle-covers.cz nebo poštou na adresu sídla Prodávajícího.
+6.3 Reklamaci lze uplatnit e-mailem na adrese reklamace@autotex.cz nebo poštou na adresu sídla Prodávajícího.
 
 6.4 Prodávající vyřídí reklamaci do 30 dnů od jejího uplatnění, pokud se s Kupujícím nedohodne na delší lhůtě.`
       },
@@ -175,7 +175,7 @@ Odesláním objednávky v E-shopu Kupující potvrzuje, že se s těmito Podmín
     sections: [
       {
         title: '1. Загальні положення',
-        content: `Ці Умови та положення (далі — «Умови») регулюють права та обов'язки продавця, AutoStyle Covers s.r.o., з юридичною адресою: Pražská 123, 110 00 Прага 1, Чеська Республіка, ІПН: 12345678 (далі — «Продавець»), та покупця (далі — «Покупець») при продажу товарів через інтернет-магазин за адресою www.autostyle-covers.cz (далі — «Інтернет-магазин»).
+        content: `Ці Умови та положення (далі — «Умови») регулюють права та обов'язки продавця, Autotex s.r.o., з юридичною адресою: Pražská 123, 110 00 Прага 1, Чеська Республіка, ІПН: 12345678 (далі — «Продавець»), та покупця (далі — «Покупець») при продажу товарів через інтернет-магазин за адресою www.autotex.cz (далі — «Інтернет-магазин»).
 
 Оформляючи замовлення в Інтернет-магазині, Покупець підтверджує, що ознайомився з цими Умовами та погоджується з ними.`
       },
@@ -228,7 +228,7 @@ Odesláním objednávky v E-shopu Kupující potvrzuje, že se s těmito Podmín
 
 6.2 Гарантійний термін починається з дати отримання товару Покупцем.
 
-6.3 Рекламацію можна подати електронною поштою на адресу reklamace@autostyle-covers.cz або поштою на адресу Продавця.
+6.3 Рекламацію можна подати електронною поштою на адресу reklamace@autotex.cz або поштою на адресу Продавця.
 
 6.4 Продавець розгляне рекламацію протягом 30 днів з моменту її отримання.`
       },
@@ -254,7 +254,7 @@ Odesláním objednávky v E-shopu Kupující potvrzuje, že se s těmito Podmín
     sections: [
       {
         title: '1. Общие положения',
-        content: `Настоящие Условия и положения (далее — «Условия») регулируют права и обязанности продавца, AutoStyle Covers s.r.o., с юридическим адресом: Pražská 123, 110 00 Прага 1, Чешская Республика, ИНН: 12345678 (далее — «Продавец»), и покупателя (далее — «Покупатель») при продаже товаров через интернет-магазин по адресу www.autostyle-covers.cz (далее — «Интернет-магазин»).
+        content: `Настоящие Условия и положения (далее — «Условия») регулируют права и обязанности продавца, Autotex s.r.o., с юридическим адресом: Pražská 123, 110 00 Прага 1, Чешская Республика, ИНН: 12345678 (далее — «Продавец»), и покупателя (далее — «Покупатель») при продаже товаров через интернет-магазин по адресу www.autotex.cz (далее — «Интернет-магазин»).
 
 Оформляя заказ в Интернет-магазине, Покупатель подтверждает, что ознакомился с настоящими Условиями и согласен с ними.`
       },
@@ -307,7 +307,7 @@ Odesláním objednávky v E-shopu Kupující potvrzuje, že se s těmito Podmín
 
 6.2 Гарантийный срок начинается с даты получения товара Покупателем.
 
-6.3 Рекламацию можно подать по электронной почте на адрес reklamace@autostyle-covers.cz или почтой на адрес Продавца.
+6.3 Рекламацию можно подать по электронной почте на адрес reklamace@autotex.cz или почтой на адрес Продавца.
 
 6.4 Продавец рассмотрит рекламацию в течение 30 дней с момента её получения.`
       },
@@ -336,7 +336,7 @@ const Terms = () => {
   return (
     <>
       <Helmet>
-        <title>{content.title} | AutoStyle Covers</title>
+        <title>{content.title} | Autotex</title>
       </Helmet>
       <Layout>
         <div className="min-h-screen bg-background py-12 md:py-16">

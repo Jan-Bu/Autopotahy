@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "AutoStyle Covers | Prémiové autopotahy a čalounění",
+    "title": "Autotex | Prémiové autopotahy a čalounění",
     "description": "Proměňte interiér svého vozu prémiovými autopotahy a profesionálním čalouněním. Kvalitní materiály, dokonalé padnutí a výjimečné řemeslné zpracování.",
     "keywords": "autopotahy, čalounění aut, interiér auta, kožené sedačky, potahy na sedadla"
   },
@@ -11,7 +11,7 @@
     "cart": "Košík"
   },
   "hero": {
-    "title": "PROMĚŇTE SVŮJ VŮZ",
+    "title": "UDĚLEJTE SVÉ AUTO VÝJIMEČNÝM",
     "subtitle": "Prémiové autopotahy a čalounění",
     "description": "Povyšte interiér svého vozu našimi ručně vyráběnými autopotahy a profesionálními čalounickými službami. Navrženo pro styl, pohodlí a odolnost.",
     "cta": "Nakupovat",
@@ -32,7 +32,7 @@
   "about": {
     "title": "O NÁS",
     "subtitle": "Vytváříme dokonalost od roku 2010",
-    "description": "AutoStyle Covers je předním dodavatelem prémiových autopotahů a čalounických služeb. S více než desetiletou zkušeností jsme proměnili tisíce interiérů vozidel po celé Evropě.",
+    "description": "Autotex je předním dodavatelem prémiových autopotahů a čalounických služeb. S více než desetiletou zkušeností jsme proměnili tisíce interiérů vozidel po celé Evropě.",
     "feature1": {
       "title": "Prémiové materiály",
       "description": "Používáme pouze nejkvalitnější kůži, látky a syntetické materiály od důvěryhodných evropských dodavatelů."
@@ -74,7 +74,7 @@
     "review3": {
       "name": "Petr H.",
       "car": "Volkswagen Golf",
-      "text": "Nejlepší investice do mého auta. Potahy jsou odolné, snadno se čistí a vypadají prémiově. Vřele doporučuji AutoStyle!"
+      "text": "Nejlepší investice do mého auta. Potahy jsou odolné, snadno se čistí a vypadají prémiově. Vřele doporučuji Autotex!"
     },
     "review4": {
       "name": "Elena S.",
@@ -133,7 +133,7 @@
       "placeholder": "Zadejte svůj e-mail",
       "button": "Přihlásit"
     },
-    "copyright": "© 2024 AutoStyle Covers. Všechna práva vyhrazena.",
+    "copyright": "© 2024 Autotex. Všechna práva vyhrazena.",
     "terms": "Obchodní podmínky",
     "privacy": "Ochrana osobních údajů",
     "cookies": "Zásady cookies"

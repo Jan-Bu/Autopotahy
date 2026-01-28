@@ -41,11 +41,11 @@ export const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
             <div className="w-10 h-10 md:w-12 md:h-12 bg-primary rounded-lg flex items-center justify-center transform group-hover:scale-105 transition-transform">
-              <span className="font-display font-bold text-primary-foreground text-lg md:text-xl">AS</span>
+              <span className="font-display font-bold text-primary-foreground text-lg md:text-xl">AT</span>
             </div>
             <div className="hidden sm:block">
               <span className="font-display font-bold text-foreground text-lg md:text-xl tracking-wider">AUTO</span>
-              <span className="font-display font-bold text-primary text-lg md:text-xl tracking-wider">STYLE</span>
+              <span className="font-display font-bold text-primary text-lg md:text-xl tracking-wider">TEX</span>
             </div>
           </Link>
 

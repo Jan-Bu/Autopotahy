@@ -64,7 +64,7 @@ const Catalogue = () => {
   return (
     <>
       <Helmet>
-        <title>{t.nav.catalogue} | AutoStyle Covers</title>
+        <title>{t.nav.catalogue} | Autotex</title>
         <meta name="description" content={t.meta.description} />
       </Helmet>
       <Layout>

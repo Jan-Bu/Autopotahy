@@ -13,7 +13,7 @@ const Cart = () => {
   return (
     <>
       <Helmet>
-        <title>{t.cart.title} | AutoStyle Covers</title>
+        <title>{t.cart.title} | Autotex</title>
       </Helmet>
       <Layout>
         <div className="min-h-screen bg-background py-8">

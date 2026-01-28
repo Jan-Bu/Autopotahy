@@ -8,6 +8,7 @@ import { Badge } from '@/components/ui/badge';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { useShopifyProduct } from '@/hooks/useShopifyProducts';
 import { cn } from '@/lib/utils';
+import { EVAVehicleSelector } from '@/components/products/EVAVehicleSelector';
 
 const Product = () => {
   const { id } = useParams<{ id: string }>();
@@ -50,7 +51,7 @@ const Product = () => {
   return (
     <>
       <Helmet>
-        <title>{name} | AutoStyle Covers</title>
+        <title>{name} | Autotex</title>
         <meta name="description" content={description} />
       </Helmet>
       <Layout>
@@ -105,11 +106,16 @@ const Product = () => {
                   <h1 className="font-display text-3xl md:text-4xl font-black text-foreground mb-2">
                     {name}
                   </h1>
-                  <div className="flex items-baseline gap-3">
-                    <span className="font-display text-3xl font-black text-primary">
-                      {t.products.priceOnRequest}
-                    </span>
-                  </div>
+                  {/* Show price selector for EVA mats, otherwise show price on request */}
+                  {(product.id === 'eva-002' || product.id === 'eva-003') ? (
+                    <EVAVehicleSelector matType={product.id === 'eva-002' ? '2D' : '3D'} />
+                  ) : (
+                    <div className="flex items-baseline gap-3">
+                      <span className="font-display text-3xl font-black text-primary">
+                        {t.products.priceOnRequest}
+                      </span>
+                    </div>
+                  )}
                 </div>
 
                 <p className="font-body text-muted-foreground leading-relaxed">

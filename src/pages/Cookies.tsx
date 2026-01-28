@@ -99,8 +99,8 @@ Please revisit this page regularly to stay informed about our use of cookies.`
         title: '8. Contact Us',
         content: `If you have any questions about our use of cookies, please contact us:
 
-Email: privacy@autostyle-covers.cz
-Address: AutoStyle Covers s.r.o., Pražská 123, 110 00 Prague 1, Czech Republic`
+Email: privacy@autotex.cz
+Address: Autotex s.r.o., Pražská 123, 110 00 Prague 1, Czech Republic`
       }
     ]
   },
@@ -192,8 +192,8 @@ Pravidelně se vracejte na tuto stránku, abyste byli informováni o našem pou�
         title: '8. Kontaktujte nás',
         content: `Máte-li jakékoli dotazy ohledně našeho používání cookies, kontaktujte nás:
 
-Email: privacy@autostyle-covers.cz
-Adresa: AutoStyle Covers s.r.o., Pražská 123, 110 00 Praha 1`
+Email: privacy@autotex.cz
+Adresa: Autotex s.r.o., Pražská 123, 110 00 Praha 1`
       }
     ]
   },
@@ -237,8 +237,8 @@ Adresa: AutoStyle Covers s.r.o., Pražská 123, 110 00 Praha 1`
       },
       {
         title: '6. Зв\'яжіться з нами',
-        content: `Email: privacy@autostyle-covers.cz
-Адреса: AutoStyle Covers s.r.o., Pražská 123, 110 00 Прага 1`
+        content: `Email: privacy@autotex.cz
+Адреса: Autotex s.r.o., Pražská 123, 110 00 Прага 1`
       }
     ]
   },
@@ -282,8 +282,8 @@ Adresa: AutoStyle Covers s.r.o., Pražská 123, 110 00 Praha 1`
       },
       {
         title: '6. Свяжитесь с нами',
-        content: `Email: privacy@autostyle-covers.cz
-Адрес: AutoStyle Covers s.r.o., Pražská 123, 110 00 Прага 1`
+        content: `Email: privacy@autotex.cz
+Адрес: Autotex s.r.o., Pražská 123, 110 00 Прага 1`
       }
     ]
   }
@@ -296,7 +296,7 @@ const Cookies = () => {
   return (
     <>
       <Helmet>
-        <title>{content.title} | AutoStyle Covers</title>
+        <title>{content.title} | Autotex</title>
       </Helmet>
       <Layout>
         <div className="min-h-screen bg-background py-12 md:py-16">
