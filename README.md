@@ -1,4 +1,4 @@
-# AutoStyle Covers - Shopify Headless Frontend
+# AUTOCASPER - Shopify Headless Frontend
 
 Moderní e-shop pro automobilové potahy a čalounění s headless Shopify integrací.
 
@@ -25,7 +25,7 @@ Moderní e-shop pro automobilové potahy a čalounění s headless Shopify integ
 1. Přihlaste se do svého Shopify Admin panelu
 2. Jděte na **Settings** > **Apps and sales channels** > **Develop apps**
 3. Klikněte na **Create an app**
-4. Pojmenujte aplikaci (např. "AutoStyle Covers Frontend")
+4. Pojmenujte aplikaci (např. "AUTOCASPER Frontend")
 5. Klikněte na **Create app**
 
 ### 2. Konfigurace Storefront API

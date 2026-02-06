@@ -31,7 +31,7 @@ const Contact = () => {
 
   const contactInfo = [
     { icon: Phone, label: t.contact.info.phone, value: '+420 123 456 789' },
-    { icon: Mail, label: t.contact.info.email, value: 'info@autotex.cz' },
+    { icon: Mail, label: t.contact.info.email, value: 'info@AUTOCASPER.cz' },
     { icon: Clock, label: t.contact.info.hours, value: t.contact.info.hoursValue },
     { icon: MapPin, label: t.contact.info.address, value: 'Pražská 123, 110 00 Praha 1' }
   ];
@@ -39,7 +39,7 @@ const Contact = () => {
   return (
     <>
       <Helmet>
-        <title>{t.nav.contact} | Autotex</title>
+        <title>{t.nav.contact} | AUTOCASPER</title>
         <meta name="description" content={t.contact.description} />
       </Helmet>
       <Layout>
@@ -188,7 +188,7 @@ const Contact = () => {
                       className="flex-1 font-body font-semibold border-blue-500 text-blue-500 hover:bg-blue-500 hover:text-white"
                     >
                       <a 
-                        href="https://m.me/autotex" 
+                        href="https://m.me/AUTOCASPER" 
                         target="_blank" 
                         rel="noopener noreferrer"
                       >

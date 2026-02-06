@@ -10,22 +10,21 @@ export const Footer = () => {
   return (
     <footer className="bg-card border-t border-border">
       <div className="container mx-auto px-4 py-12 md:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 lg:items-center">
           {/* Brand */}
-          <div className="space-y-4">
-            <Link to="/" className="flex items-center gap-2">
-              <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
-                <span className="font-display font-bold text-primary-foreground text-lg">AS</span>
-              </div>
-              <div>
-                <span className="font-display font-bold text-foreground text-lg tracking-wider">AUTO</span>
-                <span className="font-display font-bold text-primary text-lg tracking-wider">STYLE</span>
-              </div>
+          <div className="space-y-4 text-center">
+            <Link to="/" className="flex items-center justify-center">
+              <img
+                src="/logo/AUTOCASPER_logo_no_bg_2.webp"
+                alt="AUTOCASPER logo"
+                className="h-[9.75rem] w-auto"
+                loading="lazy"
+              />
             </Link>
             <p className="text-muted-foreground font-body text-sm leading-relaxed">
               {t.footer.description}
             </p>
-            <div className="flex gap-3">
+            <div className="flex justify-center gap-3">
               <a 
                 href="https://facebook.com" 
                 target="_blank" 

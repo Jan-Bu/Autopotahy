@@ -18,7 +18,7 @@ const Index = () => {
         <meta property="og:title" content={t.meta.title} />
         <meta property="og:description" content={t.meta.description} />
         <meta property="og:type" content="website" />
-        <link rel="canonical" href="https://autotex.cz" />
+        <link rel="canonical" href="https://AUTOCASPER.cz" />
       </Helmet>
       <Layout>
         <HeroSection />

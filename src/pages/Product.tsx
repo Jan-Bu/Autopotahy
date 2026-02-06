@@ -53,7 +53,7 @@ const Product = () => {
   return (
     <>
       <Helmet>
-        <title>{name} | Autotex</title>
+        <title>{name} | AUTOCASPER</title>
         <meta name="description" content={description} />
       </Helmet>
       <Layout>

@@ -99,8 +99,8 @@ Please revisit this page regularly to stay informed about our use of cookies.`
         title: '8. Contact Us',
         content: `If you have any questions about our use of cookies, please contact us:
 
-Email: privacy@autotex.cz
-Address: Autotex s.r.o., Pražská 123, 110 00 Prague 1, Czech Republic`
+Email: privacy@AUTOCASPER.cz
+Address: AUTOCASPER s.r.o., Pražská 123, 110 00 Prague 1, Czech Republic`
       }
     ]
   },
@@ -192,8 +192,8 @@ Pravidelně se vracejte na tuto stránku, abyste byli informováni o našem pou�
         title: '8. Kontaktujte nás',
         content: `Máte-li jakékoli dotazy ohledně našeho používání cookies, kontaktujte nás:
 
-Email: privacy@autotex.cz
-Adresa: Autotex s.r.o., Pražská 123, 110 00 Praha 1`
+Email: privacy@AUTOCASPER.cz
+Adresa: AUTOCASPER s.r.o., Pražská 123, 110 00 Praha 1`
       }
     ]
   },
@@ -237,8 +237,8 @@ Adresa: Autotex s.r.o., Pražská 123, 110 00 Praha 1`
       },
       {
         title: '6. Зв\'яжіться з нами',
-        content: `Email: privacy@autotex.cz
-Адреса: Autotex s.r.o., Pražská 123, 110 00 Прага 1`
+        content: `Email: privacy@AUTOCASPER.cz
+Адреса: AUTOCASPER s.r.o., Pražská 123, 110 00 Прага 1`
       }
     ]
   },
@@ -282,8 +282,8 @@ Adresa: Autotex s.r.o., Pražská 123, 110 00 Praha 1`
       },
       {
         title: '6. Свяжитесь с нами',
-        content: `Email: privacy@autotex.cz
-Адрес: Autotex s.r.o., Pražská 123, 110 00 Прага 1`
+        content: `Email: privacy@AUTOCASPER.cz
+Адрес: AUTOCASPER s.r.o., Pražská 123, 110 00 Прага 1`
       }
     ]
   }
@@ -296,7 +296,7 @@ const Cookies = () => {
   return (
     <>
       <Helmet>
-        <title>{content.title} | Autotex</title>
+        <title>{content.title} | AUTOCASPER</title>
       </Helmet>
       <Layout>
         <div className="min-h-screen bg-background py-12 md:py-16">

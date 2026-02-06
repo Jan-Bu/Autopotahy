@@ -134,7 +134,40 @@ export const shopifyApi = {
     const descRu = getMetafieldValue(metafields, 'translations', 'description_ru') || shopifyProduct.description;
 
     // Get custom metafields
-    const category = getMetafieldValue(metafields, 'custom', 'category') || 'floorMats';
+    const categoryFromMeta = getMetafieldValue(metafields, 'custom', 'category');
+    const inferCategory = () => {
+      const haystack = [
+        shopifyProduct.productType,
+        ...(shopifyProduct.tags || []),
+      ]
+        .join(' ')
+        .toLowerCase();
+
+      const isUpholstery =
+        haystack.includes('upholstery') ||
+        haystack.includes('caloun') ||
+        haystack.includes('čaloun') ||
+        haystack.includes('interior') ||
+        haystack.includes('alcantara') ||
+        haystack.includes('antara') ||
+        haystack.includes('leather') ||
+        haystack.includes('kůže') ||
+        haystack.includes('kuze');
+
+      const isFloorMats =
+        haystack.includes('floor') ||
+        haystack.includes('mat') ||
+        haystack.includes('mats') ||
+        haystack.includes('koberec') ||
+        haystack.includes('koberce') ||
+        haystack.includes('eva');
+
+      if (isUpholstery && !isFloorMats) return 'upholstery';
+      if (isFloorMats && !isUpholstery) return 'floorMats';
+      return 'floorMats';
+    };
+
+    const category = categoryFromMeta || inferCategory();
     const material = getMetafieldValue(metafields, 'custom', 'material') || 'EVA';
     const colorsJson = getMetafieldValue(metafields, 'custom', 'colors');
     const compatibilityJson = getMetafieldValue(metafields, 'custom', 'compatibility');

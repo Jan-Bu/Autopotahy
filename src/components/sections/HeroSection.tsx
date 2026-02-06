@@ -25,7 +25,8 @@ export const HeroSection = () => {
       
       {/* Content */}
       <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-3xl">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <div className="max-w-3xl">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/20 rounded-full mb-6 animate-fade-in">
             <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
@@ -60,6 +61,15 @@ export const HeroSection = () => {
                 {t.hero.secondary_cta}
               </Link>
             </Button>
+          </div>
+        </div>
+          <div className="flex justify-center lg:justify-end opacity-0 animate-fade-in" style={{ animationDelay: '0.35s' }}>
+            <img
+              src="/logo/AUTOCASPER_logo_no_bg_2.webp"
+              alt="AUTOCASPER logo"
+              className="w-full max-w-[640px] xl:max-w-[720px] h-auto"
+              loading="eager"
+            />
           </div>
         </div>
       </div>

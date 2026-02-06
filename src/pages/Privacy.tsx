@@ -11,11 +11,11 @@ const privacyContent = {
         title: '1. Data Controller',
         content: `The data controller for the processing of your personal data is:
 
-Autotex s.r.o.
+AUTOCASPER s.r.o.
 Pražská 123, 110 00 Prague 1
 Czech Republic
 Company ID: 12345678
-Email: privacy@autotex.cz
+Email: privacy@AUTOCASPER.cz
 Phone: +420 123 456 789
 
 This privacy policy explains how we collect, use, and protect your personal data in accordance with Regulation (EU) 2016/679 (GDPR) and Czech Law No. 110/2019 Coll., on personal data processing.`
@@ -119,7 +119,7 @@ All service providers are bound by data processing agreements ensuring GDPR comp
 **Right to Object (Art. 21):** Object to processing based on legitimate interests
 **Right to Withdraw Consent:** Withdraw consent at any time
 
-To exercise your rights, contact us at privacy@autotex.cz`
+To exercise your rights, contact us at privacy@AUTOCASPER.cz`
       },
       {
         title: '8. Data Security',
@@ -158,11 +158,11 @@ Email: posta@uoou.cz`
         title: '1. Správce osobních údajů',
         content: `Správcem vašich osobních údajů je:
 
-Autotex s.r.o.
+AUTOCASPER s.r.o.
 Pražská 123, 110 00 Praha 1
 Česká republika
 IČO: 12345678
-Email: privacy@autotex.cz
+Email: privacy@AUTOCASPER.cz
 Telefon: +420 123 456 789
 
 Tyto zásady ochrany osobních údajů vysvětlují, jak shromažďujeme, používáme a chráníme vaše osobní údaje v souladu s nařízením (EU) 2016/679 (GDPR) a zákonem č. 110/2019 Sb., o zpracování osobních údajů.`
@@ -266,7 +266,7 @@ Všichni poskytovatelé služeb jsou vázáni smlouvami o zpracování údajů z
 **Právo vznést námitku (čl. 21):** Námitka proti zpracování na základě oprávněných zájmů
 **Právo odvolat souhlas:** Kdykoli odvolat souhlas
 
-Pro uplatnění vašich práv nás kontaktujte na privacy@autotex.cz`
+Pro uplatnění vašich práv nás kontaktujte na privacy@AUTOCASPER.cz`
       },
       {
         title: '8. Zabezpečení údajů',
@@ -305,11 +305,11 @@ Email: posta@uoou.cz`
         title: '1. Контролер даних',
         content: `Контролером ваших персональних даних є:
 
-Autotex s.r.o.
+AUTOCASPER s.r.o.
 Pražská 123, 110 00 Прага 1
 Чеська Республіка
 ІПН: 12345678
-Email: privacy@autotex.cz
+Email: privacy@AUTOCASPER.cz
 Телефон: +420 123 456 789
 
 Ця політика конфіденційності пояснює, як ми збираємо, використовуємо та захищаємо ваші персональні дані відповідно до Регламенту (ЄС) 2016/679 (GDPR).`
@@ -388,7 +388,7 @@ Email: privacy@autotex.cz
 **Право на переносимість даних (ст. 20):** Отримати ваші дані у портативному форматі
 **Право на заперечення (ст. 21):** Заперечити проти обробки
 
-Для реалізації ваших прав зв'яжіться з нами: privacy@autotex.cz`
+Для реалізації ваших прав зв'яжіться з нами: privacy@AUTOCASPER.cz`
       },
       {
         title: '7. Безпека даних',
@@ -419,11 +419,11 @@ Web: www.uoou.cz`
         title: '1. Контролёр данных',
         content: `Контролёром ваших персональных данных является:
 
-Autotex s.r.o.
+AUTOCASPER s.r.o.
 Pražská 123, 110 00 Прага 1
 Чешская Республика
 ИНН: 12345678
-Email: privacy@autotex.cz
+Email: privacy@AUTOCASPER.cz
 Телефон: +420 123 456 789
 
 Настоящая политика конфиденциальности объясняет, как мы собираем, используем и защищаем ваши персональные данные в соответствии с Регламентом (ЕС) 2016/679 (GDPR).`
@@ -502,7 +502,7 @@ Email: privacy@autotex.cz
 **Право на переносимость данных (ст. 20):** Получить ваши данные в портативном формате
 **Право на возражение (ст. 21):** Возразить против обработки
 
-Для реализации ваших прав свяжитесь с нами: privacy@autotex.cz`
+Для реализации ваших прав свяжитесь с нами: privacy@AUTOCASPER.cz`
       },
       {
         title: '7. Безопасность данных',
@@ -534,7 +534,7 @@ const Privacy = () => {
   return (
     <>
       <Helmet>
-        <title>{content.title} | Autotex</title>
+        <title>{content.title} | AUTOCASPER</title>
       </Helmet>
       <Layout>
         <div className="min-h-screen bg-background py-12 md:py-16">
